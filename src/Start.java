@@ -14,7 +14,7 @@ public class Start extends JPanel implements KeyListener {
 
     private Timer drawTimer;
 
-    private int coin = 0;
+    private int coin = 100;
 
     public BufferedImage scaleImage(BufferedImage src, int width, int height) {
         BufferedImage scaledImage = new BufferedImage(width, height, BufferedImage.TYPE_INT_ARGB);
